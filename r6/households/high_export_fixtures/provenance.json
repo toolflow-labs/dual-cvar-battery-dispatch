@@ -1,0 +1,208 @@
+{
+  "source_url": "https://pierreh.eu/downloads/Ausgrid_solar_home_data.zip",
+  "registry_url": "https://ieee-pes-data-sharing.org/datasets/detail/5795a399-f06e-4747-b518-cb9d961616a2",
+  "source_sha256": "5a766f52b6c8b3b72730380f4422e478934bc94640a4b089dd0e0e3c055c5d82",
+  "excluded_r4_aggregate_and_r5_homes": [
+    1,
+    3,
+    6,
+    9,
+    11,
+    16,
+    18,
+    19,
+    20,
+    21,
+    31,
+    32,
+    36,
+    39,
+    41,
+    44,
+    48,
+    56,
+    61,
+    71,
+    76,
+    106,
+    155,
+    166,
+    169,
+    171,
+    173,
+    181,
+    186,
+    190,
+    193,
+    195,
+    196,
+    198,
+    220,
+    221,
+    226,
+    227,
+    239,
+    242,
+    244,
+    245,
+    252,
+    260,
+    261,
+    263,
+    265,
+    266,
+    267,
+    273,
+    274,
+    278
+  ],
+  "selection": "Among original IDs 81\u2013160, require full two-year actual GC/CL/GG and bidirectional training net load. Take the six highest average observed net export powers of the first provider year. Dates and issues are uniformly selected from complete dates of the final provider year.",
+  "candidate_households": 30,
+  "selected_households": [
+    110,
+    87,
+    150,
+    158,
+    88,
+    112
+  ],
+  "dates_per_household": 10,
+  "forecast_audit": "Both nested path ensembles and origin arrays are exactly reconstructed after masking all measurements from the issue onwards.",
+  "manifest_sha256": "723a9b2ac8887f2387c47291aaa6a1d3fd56c2fe1f4d3a61636e48d4ff7e8068",
+  "preselection_sha256": "a119c28c2351cc1777f54768aa1768ef32c55ee490d4513353e85169da6f59bc",
+  "benchmark_parameters": "Archived residential 2 kW / 4 kWh, 50% initial SOC, 1.7 kW import reference, e.g. power/energy model scale 50.",
+  "sites": [
+    {
+      "site": "residential_au_110",
+      "total_dates_with_slots": 364,
+      "selected_dates": [
+        "2012-07-01",
+        "2012-08-10",
+        "2012-09-20",
+        "2012-10-30",
+        "2012-12-09",
+        "2013-01-19",
+        "2013-02-28",
+        "2013-04-09",
+        "2013-05-20",
+        "2013-06-29"
+      ],
+      "windows_each_at_400_and_800": 20,
+      "output_sha256": {
+        "residential_au_110_400.npz": "30acc756673b63500002ebb38c751824f6ae6ba410e87e39d454da7b64f6a39d",
+        "residential_au_110_800.npz": "a642a18bc8070de8f83206a4177cae92f41ccb15097a00c1460f17006583e8b5",
+        "residential_au_110_measured.csv.gz": "a4ecc878791747e9bdff92216389f1083b766f4fb24a3b23a3016ed56559484c"
+      }
+    },
+    {
+      "site": "residential_au_087",
+      "total_dates_with_slots": 364,
+      "selected_dates": [
+        "2012-07-01",
+        "2012-08-10",
+        "2012-09-20",
+        "2012-10-30",
+        "2012-12-09",
+        "2013-01-19",
+        "2013-02-28",
+        "2013-04-09",
+        "2013-05-20",
+        "2013-06-29"
+      ],
+      "windows_each_at_400_and_800": 20,
+      "output_sha256": {
+        "residential_au_087_400.npz": "c3e0494dffb7ae3b0f1243aaa23eabaffad271995d6229ada6bf14523b486c21",
+        "residential_au_087_800.npz": "4da81abc3b1ede6b2d77f3e49a77810f6f29bb8c113e7cb1baedae7930b18b1a",
+        "residential_au_087_measured.csv.gz": "790d46e4499e8ed58bcca08b392529b11a8a2bd2afcfe4eaad3ef8fcee91bf07"
+      }
+    },
+    {
+      "site": "residential_au_150",
+      "total_dates_with_slots": 364,
+      "selected_dates": [
+        "2012-07-01",
+        "2012-08-10",
+        "2012-09-20",
+        "2012-10-30",
+        "2012-12-09",
+        "2013-01-19",
+        "2013-02-28",
+        "2013-04-09",
+        "2013-05-20",
+        "2013-06-29"
+      ],
+      "windows_each_at_400_and_800": 20,
+      "output_sha256": {
+        "residential_au_150_400.npz": "52b8573be116d3e2168ad9e24116316492ff19f6526761ff7e4ae3e78db262ab",
+        "residential_au_150_800.npz": "af6c02928d166b535e80cf8c9bddfc129020fd9bfa0dda86bc604d2ca2146805",
+        "residential_au_150_measured.csv.gz": "ce1c4ea0f9b48846b6e54be3f5514778d40323522bd36d23fd31bd1dad7cfe0d"
+      }
+    },
+    {
+      "site": "residential_au_158",
+      "total_dates_with_slots": 364,
+      "selected_dates": [
+        "2012-07-01",
+        "2012-08-10",
+        "2012-09-20",
+        "2012-10-30",
+        "2012-12-09",
+        "2013-01-19",
+        "2013-02-28",
+        "2013-04-09",
+        "2013-05-20",
+        "2013-06-29"
+      ],
+      "windows_each_at_400_and_800": 20,
+      "output_sha256": {
+        "residential_au_158_400.npz": "980d6d2136ac8d80bb29a10ecad2640476dcdfa7061861152643906e889f489d",
+        "residential_au_158_800.npz": "574bee9036cab19a8946142fc638537c5173d06dbee4e8d3afaa3472e7084236",
+        "residential_au_158_measured.csv.gz": "aa2526747e9361058400d3e2085568313330666ea865581e9522becb25b10e46"
+      }
+    },
+    {
+      "site": "residential_au_088",
+      "total_dates_with_slots": 364,
+      "selected_dates": [
+        "2012-07-01",
+        "2012-08-10",
+        "2012-09-20",
+        "2012-10-30",
+        "2012-12-09",
+        "2013-01-19",
+        "2013-02-28",
+        "2013-04-09",
+        "2013-05-20",
+        "2013-06-29"
+      ],
+      "windows_each_at_400_and_800": 20,
+      "output_sha256": {
+        "residential_au_088_400.npz": "d051752fa37a8e40e90886ebc2f494552df16849510629134006288f98a4fad5",
+        "residential_au_088_800.npz": "38d1c5ffc67ecb9cf902226e4ab62dca0b6226ffd4193035333caf9db2c9d687",
+        "residential_au_088_measured.csv.gz": "79d2022f156cfcce65597ed7842e204f4db50377b20a97894df1b32b7389c15b"
+      }
+    },
+    {
+      "site": "residential_au_112",
+      "total_dates_with_slots": 364,
+      "selected_dates": [
+        "2012-07-01",
+        "2012-08-10",
+        "2012-09-20",
+        "2012-10-30",
+        "2012-12-09",
+        "2013-01-19",
+        "2013-02-28",
+        "2013-04-09",
+        "2013-05-20",
+        "2013-06-29"
+      ],
+      "windows_each_at_400_and_800": 20,
+      "output_sha256": {
+        "residential_au_112_400.npz": "af1d99a71e1a792442d0593924cb482b2b836c2569593e43c3455d37c67428ae",
+        "residential_au_112_800.npz": "4563659e9e7f9d6d17b03705580972823540d9828cad0f9326f1e8be81f71a67",
+        "residential_au_112_measured.csv.gz": "780d53ae4d4560fc002caef28c198b3e1aea7a52eb2d023d962f27032e7e117c"
+      }
+    }
+  ]
+}

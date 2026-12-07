@@ -1,0 +1,47 @@
+{
+  "source_url": "https://data.open-power-system-data.org/household_data/2020-04-15/household_data_15min_singleindex.csv",
+  "official_csv_sha256": "eca7dee5ac6e53373cd0209bc05ba3383cd860bfa5d5e995f74fa78db8857c58",
+  "archived_subset_sha256": "d1dd8ee45ed5d86609fd86882d5decdadab1ad7c57df5c47f8381097f7bd5ce9",
+  "house": "residential4",
+  "provider_marked_15min": 4313,
+  "unflagged_contiguous_plausible_15min": 75366,
+  "unflagged_counter_discontinuities": 0,
+  "complete_observed_halfhours": 36891,
+  "utc_coverage": [
+    "2014-12-11 17:30:00+00:00",
+    "2019-05-01 22:00:00+00:00"
+  ],
+  "eligible_dates_with_both_slots": 342,
+  "chosen_local_dates": [
+    "2017-02-21",
+    "2017-03-13",
+    "2017-04-01",
+    "2017-04-19",
+    "2017-05-07",
+    "2017-05-25",
+    "2017-06-12",
+    "2017-06-30",
+    "2017-07-18",
+    "2017-08-05",
+    "2017-08-22",
+    "2017-09-09",
+    "2017-09-27",
+    "2017-10-15",
+    "2017-11-02",
+    "2017-11-20",
+    "2017-12-08",
+    "2017-12-26",
+    "2018-01-13",
+    "2018-02-03"
+  ],
+  "windows_each_at_400_and_800": 40,
+  "manifest_sha256": "ce6d30b5928bb2389800db96bb0f01d147463af8d8f103736c2456232f3d6cc6",
+  "fixture_sha256": {
+    "raw_residential4_400.npz": "5a1a0483d5a96b40f18b0a349cfdd6974aab19dfeb3f34a9dd0c2866ab5de3dc",
+    "raw_residential4_800.npz": "f2a2dce282a3827824a8fa418dcdd368a7d099720ea70668a11c97efc3757b02"
+  },
+  "prior_use": "Outside the R4 dual-CVaR algorithm design and tuning; the home is in earlier unrelated studies.",
+  "selection": "Twenty evenly spaced dates with both observed slots and 800 prior distinct paths; no solver outcomes.",
+  "forecast_causality": "All 80 forecasts and origin lists exactly reproduced after masking data at and beyond issue.",
+  "physical_setup": "R4 household settings: scale 50, 0.5 h, 48 steps, 2 kW/4 kWh, 1.70 kW import reference."
+}

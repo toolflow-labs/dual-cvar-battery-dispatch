@@ -1,0 +1,21 @@
+# Local environment and compilation products.
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+
+# Original meter archives, regenerated fixtures and result directories.
+data/
+derived/
+*.npz
+*.npy
+*.tar
+*.tar.gz
+*.csv.gz
+*.zip
+*.xlsx
+*.xls
+*.parquet
+qualify_round/bess_external/umass_*_issuance.csv
+next_round/reviewer/scenarios/panel/
+r5/validation/ausgrid_fixtures/
